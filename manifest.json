@@ -1,0 +1,24 @@
+{
+  "name": "LEVELING",
+  "short_name": "LEVELING",
+  "description": "Logic & Problem-Solving Trainer",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#3B2468",
+  "background_color": "#F2E8DA",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
