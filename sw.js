@@ -1,5 +1,5 @@
 // LEVELING v4.0 — Service Worker (network-first with cache fallback)
-const CACHE_NAME = 'leveling-v4-cache-1';
+const CACHE_NAME = 'leveling-v4-cache-2';
 const PRECACHE_URLS = [
   './',
   './index.html',
